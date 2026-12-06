@@ -3,3 +3,4 @@ clawd/test/
 clawd/*.log
 clawd/*.mp4
 __pycache__/
+.rollback/
